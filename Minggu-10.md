@@ -8,6 +8,7 @@ Mahasiswa mampu mengoperasikan Dasbor WordPress (*wp-admin*) sebagai pusat kenda
 ## 1. Anatomi Dasbor WordPress (*Pusat Kendali Website*)
 
 Dasbor WordPress (`[domain.com/wp-admin](https://domain.com/wp-admin)`) adalah ruang kendali (*back-end*) tempat pengelola bisnis mengatur seluruh aspek konten, tampilan, fungsionalitas, dan hak akses tim tanpa perlu menyentuh kode server secara langsung.
+![title](https://wordpress.org/documentation/files/2018/10/administrations_screen_4.9.4_with_note.jpg)
 
 ### Tiga Zona Utama Dasbor
 
@@ -44,6 +45,7 @@ Untuk mencegah kesalahan operasional atau kebocoran data, pengelola bisnis wajib
 
 Dalam konteks bisnis digital, tema bukan sekadar dekorasi visual, melainkan fondasi pengalaman pengguna (*User Experience*), kecepatan muat halaman (*Core Web Vitals*), dan kesiapan optimasi mesin pencari (*SEO-ready*).
 
+![title](https://i0.wp.com/wordpress.org/support/files/2019/01/themes-screen.png)
 ### Kriteria Seleksi Tema Standar Industri
 
 1. **Ringan dan Cepat (*Lightweight*):** Hindari tema yang membebani peramban dengan skrip animasi berlebihan. Tema modern seperti **Astra**, **GeneratePress**, **Kadence**, atau **Hello Elementor** memiliki ukuran kode di bawah 50 KB sehingga mempercepat waktu muat halaman (*loading speed*).
